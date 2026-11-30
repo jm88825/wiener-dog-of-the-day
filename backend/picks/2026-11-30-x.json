@@ -1,0 +1,50 @@
+{
+  "source": "x",
+  "date": "2026-11-30",
+  "postUrl": "https://x.com/realHVACMark/status/2127173274610336235",
+  "authorHandle": "realHVACMark",
+  "authorName": "Mark Cotter",
+  "likes": 5,
+  "title": "Ava the Doxie loves her rubs",
+  "text": "Mommy is given wiener rubs. Ava the Doxie loves that. https://t.co/WV4sEJK4Tn",
+  "blurb": "Ava the long-haired doxie is snuggled deep into a cozy lap, getting a rub from her human, and she is clearly loving it. Pure melted-sausage contentment.",
+  "xMedia": {
+    "duration_ms": 33920,
+    "height": 3840,
+    "media_key": "13_2127172941741760512",
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2127172941741760512/img/QWbpfT--ZVgDHKuT.jpg",
+    "type": "video",
+    "variants": [
+      {
+        "bit_rate": 2176000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2127172941741760512/vid/avc1/720x1280/7NUNtwa5ZqU80dbe.mp4"
+      },
+      {
+        "bit_rate": 950000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2127172941741760512/vid/avc1/480x852/JDfKAAgUXNC97nA4.mp4"
+      },
+      {
+        "bit_rate": 632000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2127172941741760512/vid/avc1/320x568/A0yraqiByduKTjw2.mp4"
+      },
+      {
+        "content_type": "application/x-mpegURL",
+        "url": "https://video.twimg.com/amplify_video/2127172941741760512/pl/91p6GKdrSEDMEtay.m3u8"
+      },
+      {
+        "bit_rate": 25128000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2127172941741760512/vid/avc1/2160x3840/fk5QVEzWLvlPex0m.mp4"
+      },
+      {
+        "bit_rate": 10368000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2127172941741760512/vid/avc1/1080x1920/k4XVhdnPFLqABJaX.mp4"
+      }
+    ],
+    "width": 2160
+  }
+}
