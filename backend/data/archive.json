@@ -1,6 +1,29 @@
 {
-  "updatedAt": "2026-11-30T14:56:19+00:00",
+  "updatedAt": "2026-12-01T14:50:56+00:00",
   "days": [
+    {
+      "date": "2026-12-01",
+      "title": "Oh to be a comfy dachshund",
+      "subreddit": null,
+      "author": "Jarcino_",
+      "authorHandle": "Jarcino_",
+      "authorName": "Jarcino",
+      "score": 9,
+      "scoreLabel": "likes",
+      "likes": 9,
+      "permalink": "https://x.com/Jarcino_/status/2127636691641057390",
+      "postUrl": "https://x.com/Jarcino_/status/2127636691641057390",
+      "postId": "2127636691641057390",
+      "text": "Oh to be a comfy dachshund",
+      "width": 4000,
+      "height": 3000,
+      "mediaType": "image",
+      "mediaUrl": "https://pbs.twimg.com/media/HYbiSe0a0AAeh7b.jpg",
+      "thumbnail": "https://pbs.twimg.com/media/HYbiSe0a0AAeh7b.jpg?name=small",
+      "source": "x",
+      "blurb": "This red doxie has flopped belly-up across the bed, stretched out to full sausage length with legs in the air and not a care in the world. Oh to be this comfy.",
+      "pickedAt": "2026-12-01T14:50:56+00:00"
+    },
     {
       "date": "2026-11-30",
       "title": "Ava the Doxie loves her rubs",
