@@ -1,6 +1,29 @@
 {
-  "updatedAt": "2026-12-01T14:50:56+00:00",
+  "updatedAt": "2026-12-02T14:51:02+00:00",
   "days": [
+    {
+      "date": "2026-12-02",
+      "title": "Important announcement: wiener dog",
+      "subreddit": null,
+      "author": "mattdeis",
+      "authorHandle": "mattdeis",
+      "authorName": "Matt Deis 🎲 マット・ダイス",
+      "score": 68,
+      "scoreLabel": "likes",
+      "likes": 68,
+      "permalink": "https://x.com/mattdeis/status/2128110675176149337",
+      "postUrl": "https://x.com/mattdeis/status/2128110675176149337",
+      "postId": "2128110675176149337",
+      "text": "Important announcement: wiener dog",
+      "width": 1536,
+      "height": 2048,
+      "mediaType": "image",
+      "mediaUrl": "https://pbs.twimg.com/media/HYiRXhxW0AA2HFW.jpg",
+      "thumbnail": "https://pbs.twimg.com/media/HYiRXhxW0AA2HFW.jpg?name=small",
+      "source": "x",
+      "blurb": "Important announcement indeed: this black-and-tan doxie in a little blue harness has claimed the top suitcase on the luggage cart and is riding through the airport like the VIP they clearly are.",
+      "pickedAt": "2026-12-02T14:51:02+00:00"
+    },
     {
       "date": "2026-12-01",
       "title": "Oh to be a comfy dachshund",
