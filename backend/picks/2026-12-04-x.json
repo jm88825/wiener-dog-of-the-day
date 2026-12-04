@@ -1,0 +1,40 @@
+{
+  "source": "x",
+  "date": "2026-12-04",
+  "postUrl": "https://x.com/caninedipmaldon/status/2128412474332356695",
+  "authorHandle": "caninedipmaldon",
+  "authorName": "Canine dip and dive MALDON - ESSEX",
+  "likes": 37,
+  "title": "Sausage dog Albie was scared but Terry made him feel safe",
+  "text": "Sausage dog Albie was scared but Terry made him feel safe 🐾💦💕🇬🇧 https://t.co/Zaf0MV8azw",
+  "blurb": "Albie the sausage dog wasn't so sure about the pool at first, but Terry scooped him up and held him close in the water until he felt safe. Proof that a steady pair of arms makes everything less scary.",
+  "xMedia": {
+    "duration_ms": 53708,
+    "height": 1280,
+    "media_key": "13_2128412345177120768",
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2128412345177120768/img/nsPQfyja-y1EKCXv.jpg",
+    "type": "video",
+    "variants": [
+      {
+        "bit_rate": 632000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2128412345177120768/vid/avc1/320x568/luufZzo4P5zG_sjf.mp4"
+      },
+      {
+        "bit_rate": 950000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2128412345177120768/vid/avc1/480x852/9alac-SdPL-5BvTw.mp4"
+      },
+      {
+        "bit_rate": 2176000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2128412345177120768/vid/avc1/720x1280/2qzAzVe3-kTNPlBU.mp4"
+      },
+      {
+        "content_type": "application/x-mpegURL",
+        "url": "https://video.twimg.com/amplify_video/2128412345177120768/pl/BZer5xqIYBN8A-8l.m3u8"
+      }
+    ],
+    "width": 720
+  }
+}
