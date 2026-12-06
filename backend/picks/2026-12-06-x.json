@@ -1,0 +1,40 @@
+{
+  "source": "x",
+  "date": "2026-12-06",
+  "postUrl": "https://x.com/DogSchmutz/status/2128879664655479037",
+  "authorHandle": "DogSchmutz",
+  "authorName": "Schmutz and Heidi🏳️‍🌈 🇺🇦",
+  "likes": 73,
+  "title": "A dachshund in da rain that not cares that it raining",
+  "text": "Mommy has to shows you a video of one of da rarest animals in da world.  It me, a dachshund in da rain that not cares that it raining! https://t.co/d0J0Yahe2e",
+  "blurb": "One of the rarest animals in the world, according to the poster: a dachshund who does not care one bit that it's raining. Purple harness on, nose down in the wet autumn leaves, this doxie has sniffing to do.",
+  "xMedia": {
+    "duration_ms": 21354,
+    "height": 1280,
+    "media_key": "13_2128879633214914560",
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2128879633214914560/img/gYr5heeyWbvVbmNP.jpg",
+    "type": "video",
+    "variants": [
+      {
+        "bit_rate": 632000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2128879633214914560/vid/avc1/320x568/8RrTFftVY87p88Dn.mp4"
+      },
+      {
+        "bit_rate": 950000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2128879633214914560/vid/avc1/480x852/UtNWzCjl3pZ3bR4G.mp4"
+      },
+      {
+        "bit_rate": 2176000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2128879633214914560/vid/avc1/720x1280/TZ9CtbhI4MBt4RWI.mp4"
+      },
+      {
+        "content_type": "application/x-mpegURL",
+        "url": "https://video.twimg.com/amplify_video/2128879633214914560/pl/TMwzGSgftLZcfeh2.m3u8"
+      }
+    ],
+    "width": 720
+  }
+}
