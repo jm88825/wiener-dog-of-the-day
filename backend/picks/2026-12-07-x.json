@@ -1,0 +1,40 @@
+{
+  "source": "x",
+  "date": "2026-12-07",
+  "postUrl": "https://x.com/dachshundwizard/status/2129320371468062946",
+  "authorHandle": "dachshundwizard",
+  "authorName": "DachshundWizard 🧙‍♂️",
+  "likes": 52,
+  "title": "Cute Dachshund Percival helping me do some grocery shopping",
+  "text": "Cute Dachshund Percival helping me do some grocery shopping https://t.co/n6CdkZT5BE",
+  "blurb": "Percival is on grocery duty, riding up front in the shopping cart past the produce like a tiny supervisor. Their human calls it helping, and honestly the cart does look better with a doxie in it.",
+  "xMedia": {
+    "duration_ms": 12338,
+    "height": 1280,
+    "media_key": "13_2129320351503134721",
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2129320351503134721/img/oZxlh1gXwPRclijR.jpg",
+    "type": "video",
+    "variants": [
+      {
+        "bit_rate": 632000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2129320351503134721/vid/avc1/320x568/O36hV66A1BVXTuDb.mp4"
+      },
+      {
+        "bit_rate": 950000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2129320351503134721/vid/avc1/480x852/OMnGFJ9l1k05Afds.mp4"
+      },
+      {
+        "bit_rate": 2176000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2129320351503134721/vid/avc1/720x1280/vUfkx9kmDPIzH1L0.mp4"
+      },
+      {
+        "content_type": "application/x-mpegURL",
+        "url": "https://video.twimg.com/amplify_video/2129320351503134721/pl/c6M-VcFW-rUASMbK.m3u8"
+      }
+    ],
+    "width": 720
+  }
+}
