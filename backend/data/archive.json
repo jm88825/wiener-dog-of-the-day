@@ -1,6 +1,29 @@
 {
-  "updatedAt": "2026-12-07T14:55:10+00:00",
+  "updatedAt": "2026-12-08T14:52:45+00:00",
   "days": [
+    {
+      "date": "2026-12-08",
+      "title": "Bart: They call me Jazz Doxie",
+      "subreddit": null,
+      "author": "ApplePasta",
+      "authorHandle": "ApplePasta",
+      "authorName": "TJ and Bart's Dad!",
+      "score": 12,
+      "scoreLabel": "likes",
+      "likes": 12,
+      "permalink": "https://x.com/ApplePasta/status/2129768171359895941",
+      "postUrl": "https://x.com/ApplePasta/status/2129768171359895941",
+      "postId": "2129768171359895941",
+      "text": "Bart: They call me Jazz Doxie",
+      "width": 1844,
+      "height": 4000,
+      "mediaType": "image",
+      "mediaUrl": "https://pbs.twimg.com/media/HY503EYXcAAVYqH.jpg",
+      "thumbnail": "https://pbs.twimg.com/media/HY503EYXcAAVYqH.jpg?name=small",
+      "source": "x",
+      "blurb": "Bart has melted onto the bed with chin down and eyes half-closed, the picture of a doxie with zero worries. Apparently they call this one Jazz Doxie, and honestly, that level of cool fits.",
+      "pickedAt": "2026-12-08T14:52:45+00:00"
+    },
     {
       "date": "2026-12-07",
       "title": "Cute Dachshund Percival helping me do some grocery shopping",
@@ -1322,26 +1345,6 @@
       "source": "x",
       "blurb": "A wiener dog named Gary, dressed as Gary the snail: pink spiral shell on his back, googly-eyed stalks on his head. He's holding his snout high and wearing the whole thing with remarkable dignity.",
       "pickedAt": "2026-10-10T13:52:49+00:00"
-    },
-    {
-      "date": "2026-10-09",
-      "title": "Land seal hunting for preys 🦭",
-      "subreddit": "Dachshund",
-      "author": "Pretty_Fishing5849",
-      "score": null,
-      "permalink": "https://www.reddit.com/r/Dachshund/comments/1x1dy32/land_seal_hunting_for_preys/",
-      "mediaType": "image",
-      "mediaUrl": "https://i.redd.it/36pioezzwduh1.jpeg",
-      "width": 1080,
-      "height": 2316,
-      "thumbnail": "https://preview.redd.it/36pioezzwduh1.jpeg?width=640&crop=smart&auto=webp&s=54d1d877813fecb395f23d2b03fb8ae57cc2a351",
-      "rank": 18,
-      "source": "reddit",
-      "fetchedVia": "rss",
-      "selection": "random",
-      "scoreLabel": "upvotes",
-      "pickedAt": "2026-10-09T18:52:53+00:00",
-      "blurb": "A dapple doxie in a bright orange harness goes full land seal on the beach, caught mid-pounce with one ear flipped inside out and mouth wide open. The freshly dug crater of sand behind it says the hunt is going great."
     }
   ]
 }
